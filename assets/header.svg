@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="196" viewBox="0 0 800 196" role="img" aria-label="Miorleux - Systems and OS Explorer">
+  <defs>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="0.5" stop-color="#A371F7"/>
+      <stop offset="1" stop-color="#F778BA"/>
+      <animate attributeName="x1" values="-1;0;-1" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .hi { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; fill: #8B949E; }
+      .sub { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; font-size: 18px; fill: #58A6FF; }
+      .name { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; font-size: 64px; font-weight: 700; letter-spacing: 2px; fill: url(#nameGrad); }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 0.9s steps(1) infinite; fill: #58A6FF; }
+      @keyframes floaty { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-12px); } }
+      .dot { animation: floaty 5s ease-in-out infinite; }
+      .d1 { animation-duration: 4.2s; }
+      .d2 { animation-duration: 5.8s; animation-delay: -1.4s; }
+      .d3 { animation-duration: 6.6s; animation-delay: -2.6s; }
+      .d4 { animation-duration: 4.9s; animation-delay: -0.8s; }
+      .d5 { animation-duration: 7.2s; animation-delay: -3.1s; }
+    </style>
+  </defs>
+
+  <!-- floating decorative dots -->
+  <g opacity="0.35">
+    <circle class="dot d1" cx="86" cy="52" r="5" fill="#58A6FF"/>
+    <circle class="dot d2" cx="712" cy="44" r="4" fill="#A371F7"/>
+    <circle class="dot d3" cx="640" cy="152" r="6" fill="#F778BA"/>
+    <circle class="dot d4" cx="150" cy="150" r="4" fill="#3FB950"/>
+    <circle class="dot d5" cx="748" cy="110" r="3" fill="#58A6FF"/>
+    <circle class="dot d2" cx="40" cy="120" r="3" fill="#F778BA"/>
+  </g>
+
+  <text x="400" y="40" text-anchor="middle" class="hi" font-size="16" letter-spacing="3">HEY, I&#39;M</text>
+
+  <text x="400" y="108" text-anchor="middle" class="name">Miorleux</text>
+
+  <!-- typewriter subtitle: per-character opacity reveal (works in <img>-embedded SVG) -->
+  <text x="400" y="150" text-anchor="middle" class="sub"><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0001;0.0114;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>c</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0114;0.0227;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0227;0.0341;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>n</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0341;0.0454;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0454;0.0568;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>t</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0568;0.0681;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/> </tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0681;0.0795;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>r</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0795;0.0908;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0908;0.1022;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>l</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1022;0.1135;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>e</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1135;0.1249;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/> </tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1249;0.1362;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>=</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1362;0.1476;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/> </tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1476;0.1589;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>&quot;</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1589;0.1703;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>S</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1703;0.1816;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>y</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1816;0.1930;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1930;0.2043;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>t</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2043;0.2157;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>e</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2157;0.2270;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>m</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2270;0.2384;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>s</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2384;0.2497;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/> </tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2497;0.2611;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>&amp;</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2611;0.2724;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/> </tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2724;0.2838;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>O</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2838;0.2951;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>S</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2951;0.3065;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/> </tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3065;0.3178;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>E</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3178;0.3292;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>x</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3292;0.3405;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>p</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3405;0.3519;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>l</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3519;0.3632;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>o</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3632;0.3746;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>r</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3746;0.3859;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>e</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3859;0.3973;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>r</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3973;0.4086;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>&quot;</tspan><tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4086;0.4200;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>;</tspan></text>
+
+  <!-- blinking cursor, shown only while the line is typed -->
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.41;0.42;0.84;0.86;1" dur="9.0s" repeatCount="indefinite"/>
+    <rect class="cursor" x="606" y="133" width="10" height="21" rx="1"/>
+  </g>
+</svg>

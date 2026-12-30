@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="30" viewBox="0 0 64 30" role="img" aria-label="Rust">
+  <defs>
+    <clipPath id="pill"><rect width="64" height="30" rx="6"/></clipPath>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#pill)">
+    <rect width="64" height="30" fill="#000000"/>
+    <g transform="skewX(-24)">
+      <rect x="0" y="0" width="26" height="30" fill="url(#shine)">
+        <animateTransform attributeName="transform" type="translate" values="-80 0;144 0" dur="4.2s" begin="1.05s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="63" height="29" rx="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <text x="32.0" y="20" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">Rust</text>
+</svg>

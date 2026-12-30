@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-label="Currently focused on">
+  <style><![CDATA[
+    .txt { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; font-size: 19px; fill: #7D8590; letter-spacing: 0.3px; }
+    @keyframes rowIn {
+      0%   { opacity: 0; transform: translateX(-16px); }
+      9%   { opacity: 1; transform: translateX(0); }
+      80%  { opacity: 1; transform: translateX(0); }
+      94%  { opacity: 0; transform: translateX(12px); }
+      100% { opacity: 0; transform: translateX(12px); }
+    }
+    .row { animation: rowIn 6.4s ease-in-out infinite; opacity: 0; }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: 0.28s; }
+    .r3 { animation-delay: 0.56s; }
+    .r4 { animation-delay: 0.84s; }
+    @media (prefers-color-scheme: dark) {
+      .txt { fill: #C9D1D9; }
+    }
+    @media (prefers-color-scheme: light) {
+      .txt { fill: #57606A; }
+    }
+  ]]></style>
+  <g class="row r1">
+    <circle cx="46" cy="28" r="5" fill="#58A6FF"/>
+    <text x="68" y="34" class="txt">Learning Operating System Concepts</text>
+  </g>
+  <g class="row r2">
+    <circle cx="46" cy="62" r="5" fill="#A371F7"/>
+    <text x="68" y="68" class="txt">Exploring Kernel Development</text>
+  </g>
+  <g class="row r3">
+    <circle cx="46" cy="96" r="5" fill="#F778BA"/>
+    <text x="68" y="102" class="txt">Building System-level Projects</text>
+  </g>
+  <g class="row r4">
+    <circle cx="46" cy="130" r="5" fill="#3FB950"/>
+    <text x="68" y="136" class="txt">Diving into Computer Architecture</text>
+  </g>
+</svg>
